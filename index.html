@@ -277,7 +277,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .pa-nav a span{font:400 13px var(--serif);color:var(--gold-ink);padding-top:2px}
 .pa-nav a:hover,.pa-nav a.is-active{color:var(--navy)}
 .pa-nav a.is-active{font-weight:700;padding-left:8px;box-shadow:inset 2px 0 0 var(--gold)}
-.pa{padding:56px 0;border-top:1px solid var(--line-2);scroll-margin-top:calc(var(--hdr) + 28px)}
+.pa{padding:56px 0;border-top:1px solid var(--line-2)}
 .pa:first-child{padding-top:0;border-top:0}
 .pa-n{display:flex;align-items:center;gap:14px;margin:0 0 14px;font:400 15px var(--serif);color:var(--gold-ink)}
 .pa-n::after{content:"";width:40px;height:1px;background:var(--gold)}
@@ -289,7 +289,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .scope li::before{content:"";position:absolute;left:0;top:1.45em;width:12px;height:1px;background:var(--gold)}
 
 /* 11 Team */
-.profile{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:start;padding-block:clamp(48px,5vw,72px);border-top:1px solid var(--line-2);scroll-margin-top:calc(var(--hdr) + 28px)}
+.profile{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:start;padding-block:clamp(48px,5vw,72px);border-top:1px solid var(--line-2)}
 .profile:first-of-type{border-top:0;padding-top:0}
 .profile .portrait{max-width:380px}
 .profile h3{font-size:clamp(26px,2.6vw,34px)}
@@ -437,6 +437,11 @@ form{display:grid;gap:22px;padding:clamp(24px,3.4vw,44px);background:#fff;border
 @media (max-width:380px){
  .menu a{font-size:12.5px}
  .wm-name{font-size:17px}
+ .menu ul{overflow-x:auto;scrollbar-width:none}
+}
+@media (max-width:340px){
+ .menu a{font-size:11.5px}
+ .topbar ul{font-size:12px}
 }
 
 /* 16 Motion, print */
@@ -476,42 +481,20 @@ form{display:grid;gap:22px;padding:clamp(24px,3.4vw,44px);background:#fff;border
  </symbol>
 </svg>
 
+
 <a class="skip" href="#content">Skip to content</a>
 
-<!-- ============ Disclaimer gate (Bar Council of India rules) ============ -->
-<dialog class="gate" id="gate" aria-labelledby="gate-title">
- <div class="gate-card">
-  <div class="gate-head">
-   <span class="brand"><svg class="badge" aria-hidden="true"><use href="#nks-badge"/></svg><span class="wm"><span class="wm-name">NKS LAW OFFICES</span><span class="wm-tag">Advocates &amp; Solicitors</span></span></span>
-  </div>
-  <div class="gate-body" tabindex="-1" autofocus>
-   <h2 id="gate-title">Disclaimer &amp; confirmation</h2>
-   <p>As per the rules of the Bar Council of India, advocates and law firms are not permitted to solicit work or advertise in any form. By clicking “I agree”, you confirm that:</p>
-   <ul>
-    <li>you are seeking information about NKS Law Offices of your own accord, and there has been no advertisement, solicitation, invitation or inducement from the firm or any of its members;</li>
-    <li>the information on this website is provided for your general information only and is not legal advice;</li>
-    <li>viewing this website, or writing to the firm through it, does not create a lawyer–client relationship;</li>
-    <li>NKS Law Offices is not liable for any action taken on the basis of the material on this website, and you should seek independent legal advice on any specific matter;</li>
-    <li>this website and any dispute about it are subject to the exclusive jurisdiction of the courts at New Delhi.</li>
-   </ul>
-  </div>
-  <div class="gate-actions">
-   <button class="btn" id="agree" type="button">I agree</button>
-   <a class="btn ghost" href="https://www.google.com" rel="noopener">I disagree</a>
-  </div>
- </div>
-</dialog>
 
 <!-- ============ Header ============ -->
-<div class="topbar dark">
+<aside class="topbar dark" aria-label="Contact details">
  <div class="wrap">
   <p>New Delhi · Faridabad · Chandigarh</p>
   <ul>
-   <li><a data-phone href="#"><b>T</b><span></span></a></li>
-   <li><a data-email href="#"><b>E</b><span></span></a></li>
+   <li><a data-phone href="#"><b aria-hidden="true">T</b><span class="sr">Phone: </span><span></span></a></li>
+   <li><a data-email href="#"><b aria-hidden="true">E</b><span class="sr">Email: </span><span></span></a></li>
   </ul>
  </div>
-</div>
+</aside>
 
 <header class="mast" id="mast">
  <div class="wrap">
@@ -537,13 +520,14 @@ form{display:grid;gap:22px;padding:clamp(24px,3.4vw,44px);background:#fff;border
 <div class="view" data-view="home">
 
  <section class="hero dark" id="hero" aria-roledescription="carousel" aria-label="Introduction">
+  <h1 class="sr" tabindex="-1">NKS Law Offices, Advocates &amp; Solicitors</h1>
   <div class="slides" id="slides" aria-live="off">
 
    <div class="slide on" role="group" aria-roledescription="slide" aria-label="1 of 3" data-photo="images/banner/slide-1.jpg">
     <div class="wrap slide-in">
      <div class="slide-text">
       <p class="eyebrow">Advocates &amp; Solicitors</p>
-      <h1 tabindex="-1">NKS Law Offices</h1>
+      <p class="h">NKS Law Offices</p>
       <p>A partner-led law firm in dispute resolution, regulatory matters and commercial advisory, led by Adv N K Sharma.</p>
       <div class="actions"><a class="btn" href="#practice-areas">Practice areas</a><a class="btn line" href="#team">Our team</a></div>
      </div>
@@ -1090,6 +1074,30 @@ form{display:grid;gap:22px;padding:clamp(24px,3.4vw,44px);background:#fff;border
  </div>
 </footer>
 
+<!-- ============ Disclaimer gate (Bar Council of India rules) ============ -->
+<dialog class="gate" id="gate" aria-labelledby="gate-title">
+ <div class="gate-card">
+  <div class="gate-head">
+   <span class="brand"><svg class="badge" aria-hidden="true"><use href="#nks-badge"/></svg><span class="wm"><span class="wm-name">NKS LAW OFFICES</span><span class="wm-tag">Advocates &amp; Solicitors</span></span></span>
+  </div>
+  <div class="gate-body" tabindex="-1" autofocus>
+   <h2 id="gate-title">Disclaimer &amp; confirmation</h2>
+   <p>As per the rules of the Bar Council of India, advocates and law firms are not permitted to solicit work or advertise in any form. By clicking “I agree”, you confirm that:</p>
+   <ul>
+    <li>you are seeking information about NKS Law Offices of your own accord, and there has been no advertisement, solicitation, invitation or inducement from the firm or any of its members;</li>
+    <li>the information on this website is provided for your general information only and is not legal advice;</li>
+    <li>viewing this website, or writing to the firm through it, does not create a lawyer–client relationship;</li>
+    <li>NKS Law Offices is not liable for any action taken on the basis of the material on this website, and you should seek independent legal advice on any specific matter;</li>
+    <li>this website and any dispute about it are subject to the exclusive jurisdiction of the courts at New Delhi.</li>
+   </ul>
+  </div>
+  <div class="gate-actions">
+   <button class="btn" id="agree" type="button">I agree</button>
+   <a class="btn ghost" href="https://www.google.com" rel="noopener">I disagree</a>
+  </div>
+ </div>
+</dialog>
+
 <noscript><p style="position:fixed;left:0;right:0;bottom:0;margin:0;padding:14px 20px;background:#0d1f5c;color:#fff;text-align:center;z-index:99">Please turn on JavaScript to view this website.</p></noscript>
 
 <script>
@@ -1114,11 +1122,11 @@ const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* ---------- Contact details ---------- */
 $$('[data-email]').forEach(a => {
  a.href = 'mailto:' + SITE.email;
- (a.querySelector('span') || a).textContent = SITE.email;
+ (a.querySelector('span:not(.sr)') || a).textContent = SITE.email;
 });
 $$('[data-phone]').forEach(a => {
  a.href = 'tel:' + SITE.tel;
- (a.querySelector('span') || a).textContent = SITE.phone;
+ (a.querySelector('span:not(.sr)') || a).textContent = SITE.phone;
 });
 $$('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });
 
@@ -1135,6 +1143,8 @@ $('#agree').addEventListener('click', () => {
  accepted = true;
  try { sessionStorage.setItem(KEY, '1'); } catch (e) {}
  gate.close ? gate.close() : gate.removeAttribute('open');
+ const h = $('.view:not([hidden]) h1');
+ if (h) h.focus({ preventScroll: true });   // continue from the page, not the end of it
 });
 
 /* ---------- Photos: shown automatically when the file exists ---------- */
