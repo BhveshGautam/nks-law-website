@@ -31,7 +31,7 @@ All values come from Version A. Only the small-text gold and some greys are deep
 | `--line` / `--line-2` | `#e3dfd5` / `#d3cdbf` | Hairlines. |
 | `--on`, `--on-soft`, `--on-mute` | `#f7f5ef`, `#d3d9ec`, `#a9b3d6` | Text on navy. |
 
-The automatic dark mode in A is removed, as already agreed for Version B.
+Automatic dark mode follows the visitor's system setting, as in Version A, using A's dark colours (page `#0e1220`, alternate bands `#161b2c`, text `#eeeae6`, secondary `#b3aba5`, gold text `#e3c77e`). The navy banner, title bands, courts band, footer and illustrations stay the same in both modes. There is no manual switch.
 
 ## 3. Typography rules
 

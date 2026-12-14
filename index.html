@@ -25,7 +25,7 @@
    TYPE Libre Baskerville 700 for headings (close to the logo lettering), Lato for text
    LAYOUT unchanged from Version A: sticky letterhead header; home = slider, intro + figures,
    founder message, practices, team strip, courts, offices; phone stacks everything */
-:root{color-scheme:light;
+:root{color-scheme:light dark;
 --bg:#fff;--ink:#23201f;--soft:#5f5853;--alt:#f6f4ef;--line:#e3dfd5;--line-2:#d3cdbf;
 --navy:#0d1f5c;--navy-2:#09174a;--navy-line:#26397c;--gold:#c4a24c;--gold-lt:#e3c77e;--gold-ink:#83651a;
 --on:#f7f5ef;--on-soft:#d3d9ec;--on-mute:#a9b3d6;
@@ -273,6 +273,24 @@ html:has(.gate[open]){overflow:hidden}
 @media(prefers-reduced-motion:no-preference){.view:not([hidden]){animation:in .4s var(--ease)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation:none!important}}
 @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* Dark mode: follows the visitor's system setting. Colours from Version A's
+   dark theme; navy and gold bands, the banner and its illustrations are unchanged. */
+@media (prefers-color-scheme:dark){
+:root{--bg:#0e1220;--ink:#eeeae6;--soft:#b3aba5;--alt:#161b2c;--line:#2a3150;--line-2:#3a4366;--gold-ink:#e3c77e}
+h1,h2,h3,h4,.facts b,.tc b,.sign b,.ways b,.more,.menu a,.off dd a{color:var(--ink)}
+.facts b{color:var(--gold-lt)}
+header{background:#0b1330;color:#f7f5ef}
+.more:hover{border-color:var(--ink)}
+.alt :focus-visible,.band:not(.courts) :focus-visible{outline-color:var(--gold)}
+.pa:hover{background:#141a2b}
+.pa.all{background:var(--navy)}
+.gcard .btn.ghost{color:var(--ink);border-color:var(--gold)}
+.err{color:#f19a8e}
+[aria-invalid=true]{border-color:#f19a8e;box-shadow:inset 3px 0 0 #f19a8e}
+input:focus-visible,textarea:focus-visible,select:focus-visible{outline-color:var(--gold);border-color:var(--gold)}
+.portrait.has-photo{background:var(--alt)}
+}
 </style>
 </head>
 <body>
