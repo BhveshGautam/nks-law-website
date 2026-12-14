@@ -1,100 +1,119 @@
 # NKS Law Offices: design rulebook
 
-The design rules for the NKS Law Offices website (Version C onwards). It follows the nine-section structure of the Awesome DESIGN.md collection. `CLAUDE.md` holds the facts and compliance rules; this file holds the visual rules. If the two ever disagree, `CLAUDE.md` wins.
+The visual rules for Version C. It follows the nine-section structure of the Awesome DESIGN.md collection. `CLAUDE.md` holds the facts and compliance rules; this file holds the visual rules. If they disagree, `CLAUDE.md` wins.
 
-Status: **foundations agreed; creative direction not yet chosen.** Sections marked *(direction)* are filled in once the owner picks one of the three directions in `design/directions/`.
+**Direction: refine Version A, do not reinvent it.** Version A (`reference/version-a.html`) is the visual and structural foundation. Version B (`reference/version-b.html`) is a reference only for technical, accessibility and factual corrections. Where a design skill's advice conflicts with Version A's identity, Version A wins.
+
+Status: direction agreed in principle; the homepage preview is in `design/refinement/`. The full website is built only after the owner approves.
 
 ---
 
 ## 1. Visual theme and atmosphere
 
-- **Character:** an established Indian chambers practice. It should feel quiet, exact, unhurried and confident, closer to a well-set legal document or a letterhead than to a marketing page.
-- **Register:** informational, never promotional (Bar Council of India Rules, Rule 36). The design must not sell. It presents the firm, its areas of practice, its people and how to reach it.
-- **One bold move per screen.** Spend boldness in a single place (scale of type, a framed field or an architectural image) and keep everything around it plain.
-- **Earned decoration only.** Every ornament must come from the brand (the badge's double gold frame, the gold rule under the wordmark) or from Indian civic architecture. There are no generic icons, stock illustrations or abstract blobs.
+- Version A's idea stays: **the firm's own letterhead**. A white header with navy serif capitals and a gold rule, a navy three-slide banner, then calm white and stone bands.
+- The character to keep is formal, restrained and clear. It is informational, never promotional (Bar Council of India Rules, Rule 36).
+- Refinement means better proportions, type, alignment, illustration finish and states. It does not mean new concepts, themes, layouts or sections.
 
 ## 2. Colour palette and roles
 
+All values come from Version A. Only the small-text gold and some greys are deepened, so that they pass contrast checks.
+
 | Token | Hex | Role |
 |---|---|---|
-| `--navy` | `#0d1f5c` | Logo navy. Headings, primary text links, primary buttons, the badge. |
-| `--navy-2` | `#09174a` | Deep fields (hero bands, footer). |
-| `--navy-3` | `#06103a` | Gradient floor on deep fields only. |
-| `--gold` | `#c4a24c` | Logo gold. **Lines only** on white: rules, frames, underlines, focus rings. Never small text on white (contrast 2.4:1). |
-| `--gold-ink` | `#7d6118` | Gold for small text on white or stone (contrast 5.8:1 on white, 5.3:1 on stone). |
-| `--gold-lt` | `#dcc07a` | Gold text on navy (contrast 9.6:1). |
-| `--ink` | `#1b1f2e` | Body text. |
-| `--muted` | `#585c69` | Secondary text, labels (contrast 6.6:1 on white). |
-| `--paper` | `#ffffff` | Default ground. |
-| `--stone` | `#f6f4ef` | Alternating sections; the brand's warm off-white. |
-| `--rule` | `#dcd6c8` | Hairlines between items. |
+| `--navy` | `#0d1f5c` | Logo navy. Headings, banner, page title bands, the "All practice areas" tile. |
+| `--navy-2` | `#09174a` | Courts band and footer. Text on gold buttons. |
+| `--gold` | `#c4a24c` | Logo gold. Rules, header underline, button fill, borders, bullets. Not used for small text on white. |
+| `--gold-lt` | `#e3c77e` | Gold text on navy (9.3:1). |
+| `--gold-ink` | `#83651a` | Gold for small text on white and stone (5.8:1 and 5.0:1). Replaces A's `#9a7a28`, which failed at 4.0:1 and 3.7:1. |
+| `--ink` | `#23201f` | Body text (A's warm near-black). |
+| `--soft` | `#5f5853` | Secondary text. |
+| `--alt` | `#f6f4ef` | Stone for alternating bands (A). |
+| `--line` / `--line-2` | `#e3dfd5` / `#d3cdbf` | Hairlines. |
+| `--on`, `--on-soft`, `--on-mute` | `#f7f5ef`, `#d3d9ec`, `#a9b3d6` | Text on navy. |
 
-Rules:
-- Navy and gold on white is the identity. No other hues: no blue accent, red or green, except form error text, which uses `#a3261b` on white.
-- Gold covers less than about 5% of any screen.
-- All colours are tokens. There are no raw hex values in component styles (apart from inside the logo SVG, which is artwork).
+The automatic dark mode in A is removed, as already agreed for Version B.
 
 ## 3. Typography rules
 
-- **Logo lettering:** the wordmark and badge are always set in **Libre Baskerville 700**, whatever the text faces, because they are artwork.
-- **Headings:** one bold, classic serif *(direction)*. Weight is 600–700 at display sizes; an italic of the same face may carry one emphasised phrase per heading.
-- **Body:** one clean sans-serif *(direction)*. Size 16–17 px on phones and 17–19 px for lead paragraphs. Line height is 1.6, and measure is 60–75 characters.
-- **Scale:** display headings use `clamp()`, about 44 px on a phone to about 100 px on a large desktop; section headings run 28–40 px.
-- **Capitals:** use letter-spaced capitals sparingly, for at most one role (for example the menu, or corner labels), never for running labels above every heading.
-- **Figures and dates:** "since 1999", "27+ years". Never imply that the firm itself is older than it is.
-- **Punctuation:** curly quotes, a real ampersand in names, and "&" kept exactly as the practice-area names have it.
+- Keep A's faces: **Libre Baskerville 700** for headings and the wordmark, and **Lato** (400/700) for text. A design checker flags Lato as over-used; it stays, because it is part of A's identity.
+- Scale:
+  - banner headings 34–52 px;
+  - section headings 28–38 px;
+  - card headings about 19 px;
+  - body 17 px;
+  - lead 18–20 px;
+  - labels 14.5–15 px.
+- Fix A's inverted hierarchy, where the lead paragraph was greyer than the body text: the lead now uses the main text colour.
+- The banner label ("Advocates & Solicitors", "Courts & forums", "Our offices") stays in gold Libre Baskerville, with a short gold rule before it.
+- Practice-area names are set exactly as `CLAUDE.md` fixes them, in title case.
 
 ## 4. Component stylings
 
-- **Brand lock-up:** badge plus wordmark plus a gold-ruled tagline, unchanged from Version A's redraw. It needs at least 12 px clear space and is never stretched, recoloured or set on a busy image.
-- **Menu:** five items, in the order Home, About us, Practice areas, Our team, Contact us. The current page is marked with a gold underline, never by colour alone. It stays on one line from 360 px upward.
-- **Links:** text plus a 1.5 px gold underline; the underline thickens or darkens on hover. Arrow glyphs are not used by default.
-- **Buttons:** square corners. Primary is navy fill with white text. Secondary is a 1 px navy outline. On navy, the outline is gold. Each needs a visible pressed (`:active`) state.
-- **Focus:** a 2 px gold outline with 3 px offset (navy on gold or light grounds where needed). It is always visible and has no transition.
-- **Lists of practice areas:** a ruled register (hairline between items). Numbering appears only where order matters; the seven areas are not a sequence.
-- **Disclaimer gate:** a modal dialog using the site's own type and colours. "I agree" is the primary button and "I disagree" the secondary. Its wording stays as approved.
-- **Portraits:** a fixed ratio of 4:5. With no photo, a neutral navy-on-stone fallback with the person's initials or silhouette, never a stock face.
+- **Logo:** A's badge is unchanged: white inner gap, gold frame, navy field, N and S in white, K in gold. The tagline gains the gold rules on either side, as in the original logo artwork.
+- **Header:** sticky, white, with a 3 px gold bottom rule (A). Its edges align with the page content. The current page is bold with a gold underline (A), and the underline also draws in on hover.
+- **Buttons:** A's gold-filled primary button and outlined secondary, now with hover, pressed and focus states.
+- **Text links:** "About the firm →" style (A's arrows are kept), set as a navy link on a gold underline.
+- **Slider controls:** A's previous / dots / next row, centred. Chevrons are drawn as crisp icons, and a **pause** button is added, since automatic slides need one under WCAG 2.2.2.
+- **Practice tiles:** A's 4 × 2 grid of seven areas plus the navy "All practice areas" tile.
+  - The icons are redrawn on one grid with one line weight.
+  - Titles reserve two lines, so the descriptions align.
+  - A thin gold rule draws in on hover.
+- **Portraits:** A's navy 4:5 frames with a gold inner line and initials. Placeholder silhouettes are redrawn more finely.
+- **Courts list:** A's two-column list. Gold markers become small diamonds, and sub-labels ("District, State and National") replace the dash.
+- **Office cards:** A's gold-topped cards. Contact rows sit on a common baseline, and the address breaks at sensible points.
 
 ## 5. Layout principles
 
-- A 12-column grid, maximum content width 1440 px, outer padding `clamp(20px, 5.2vw, 88px)`.
-- Spacing follows a 4 px base: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128.
-- Asymmetry is preferred to centring for content; centring is kept for short ceremonial moments (the gate, a quotation).
-- Vary section structure down the page; the same "heading + three cards" block never appears twice in a row.
-- No "Why choose us", testimonials, client logos, counters that animate, awards or rankings.
+- Homepage order stays exactly as in A:
+  1. slider;
+  2. "A partner-led law firm" with the figures;
+  3. message from the founder;
+  4. practice areas;
+  5. our team;
+  6. courts and forums;
+  7. offices;
+  8. footer.
+- One content width (1200 px) shared by header, banner and every band, so all left edges align.
+- Band spacing is 56–104 px, one column gap is used throughout, and the founder portrait is capped so it no longer dominates.
 
 ## 6. Depth and elevation
 
-- The site is flat. Depth comes from ground changes (white, stone, navy) and hairlines, not shadows.
-- The single permitted shadow is a soft one under the sticky header after scrolling, and under the gate dialog.
-- No glass effects, blurs or gradients on text. A gradient is allowed only as a subtle light-fall on deep navy fields.
+Flat, as in A. Depth comes from navy, white and stone bands and from hairlines. There are no shadows, apart from the soft floor shadow drawn inside the illustrations.
 
 ## 7. Do's and don'ts
 
 **Do**
-- Keep every fact exactly as `CLAUDE.md` states it, and mark missing content as a clearly labelled placeholder.
-- Show courts and forums as a plain list of nine.
-- Keep the email address in one place in the code (`SITE.email`).
-- Test with keyboard only, at 200% zoom and with reduced motion.
+- Correct "10 forums" to **9 forums**.
+- Remove "full-service".
+- Keep every fact as `CLAUDE.md` states it.
+- Carry over Version B's functional and accessibility fixes:
+  - disclaimer dialog behaviour;
+  - skip link;
+  - one main heading per page;
+  - page titles and meta description;
+  - static HTML content for search engines;
+  - form validation;
+  - photo auto-detection;
+  - the single email setting.
 
 **Don't**
-- Use superlatives ("best", "leading", "top", "No. 1"), calls to hire, or sales wording.
-- Invent people, figures, results, years of the firm, clients or awards.
-- Add pages, features, libraries, trackers or third-party embeds without the owner's approval.
-- Remove an element only because a design checker calls it common. Judge each one on whether it serves NKS.
+- Add sections, themes, layouts, features or libraries without the owner's approval.
+- Remove one of A's elements only because a checker calls it common (arrows, Lato and the icon tiles stay).
+- Use superlatives or sales language, or invent people, figures or results.
 
 ## 8. Responsive behaviour
 
-- Check at 320, 360, 390, 768, 1024, 1440 and 1920 px. No horizontal scrolling at any width.
-- On phones, the brand sits above a one-line menu. Touch targets are at least 44 px high.
-- Display type steps down with `clamp()` and never wraps to more than five lines on a 390 px screen.
-- Images use `srcset` and sizes, with `width`/`height` attributes set to prevent layout shift.
+- Check at 320, 360, 390, 768, 1024, 1440 and 1920 px, with no horizontal scrolling.
+- On phones, the logo sits above A's one-line menu, which now fits without scrolling from 360 px up.
+- In the banner on phones, the illustration sits above the text (A), and the buttons share the width.
+- Practice tiles become one column, team portraits two columns, and courts one column.
 
 ## 9. Agent prompt guide
 
-When generating or changing pages for this site:
-1. Read `CLAUDE.md`, then this file.
-2. Use only the tokens in section 2 and the faces in section 3.
-3. Motion: transitions of 150–250 ms on hover and focus with ease-out; slides crossfade over 600–900 ms; nothing moves on its own except an optional, pausable banner; `prefers-reduced-motion` turns all of it off.
-4. After a change, render desktop (1440) and phone (390) screenshots and compare them with the previous version before reporting.
-5. Run the accessibility check (axe, zero violations) and the overflow check at every width in section 8.
+1. Read `CLAUDE.md`, then this file, then `reference/version-a.html`.
+2. Change Version A's code in place, keeping its structure and class names. Do not start from Version B's markup.
+3. Motion follows the Animate guidance:
+   - hover and focus transitions take 150–300 ms, using ease-out;
+   - the slider keeps A's sideways slide every 7 seconds, and pauses on hover, on focus and with the pause button;
+   - reduced motion turns all of it off.
+4. After each change, render desktop (1440) and phone (390), compare them with Version A side by side, and run axe (zero violations).
