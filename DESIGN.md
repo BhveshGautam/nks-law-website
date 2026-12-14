@@ -4,7 +4,7 @@ The visual rules for Version C. It follows the nine-section structure of the Awe
 
 **Direction: refine Version A, do not reinvent it.** Version A (`reference/version-a.html`) is the visual and structural foundation. Version B (`reference/version-b.html`) is a reference only for technical, accessibility and factual corrections. Where a design skill's advice conflicts with Version A's identity, Version A wins.
 
-Status: direction agreed in principle; the homepage preview is in `design/refinement/`. The full website is built only after the owner approves.
+Status: approved and built in `index.html`. The approved homepage preview is in `design/refinement/`.
 
 ---
 
