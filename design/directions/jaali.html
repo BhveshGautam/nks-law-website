@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direction 3: Jaali (preview)</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+ --navy:#0d1f5c;--navy-2:#09174a;--gold:#c4a24c;--gold-lt:#dcc07a;--gold-ink:#7d6118;
+ --ink:#1b1f2e;--muted:#5a5e6b;--stone:#f6f4ef;--rule:#e0d9c9;
+ --serif:"Cormorant Garamond",Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif;
+ --pad:clamp(20px,5.2vw,88px);
+}
+*{box-sizing:border-box;margin:0}
+body{font:400 17px/1.6 var(--sans);color:var(--ink);background:var(--stone);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{padding-inline:var(--pad);max-width:1440px;margin-inline:auto}
+.mast{background:#fff;border-bottom:1px solid var(--rule)}
+.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:20px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--navy)}
+.badge{width:62px;height:38px;flex:none}
+.wm-name{display:block;font:700 21px/1.1 "Libre Baskerville",serif;letter-spacing:.03em;white-space:nowrap}
+.wm-tag{display:flex;align-items:center;gap:8px;margin-top:6px;font:400 11.5px/1 "Libre Baskerville",serif;font-weight:400;color:var(--gold-ink);white-space:nowrap}
+.wm-tag::before,.wm-tag::after{content:"";flex:1;height:1px;background:var(--gold)}
+.menu ul{display:flex;gap:36px;list-style:none;padding:0}
+.menu a{font:500 15px/1 var(--sans);text-decoration:none;color:var(--navy);padding:8px 0;border-bottom:1.5px solid transparent}
+.menu a[aria-current]{border-color:var(--gold)}
+
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,6vw,104px);align-items:end;padding-block:clamp(36px,6vh,64px) 0}
+.text{padding-bottom:clamp(40px,8vh,88px)}
+.where{font:500 14px/1.4 var(--sans);color:var(--gold-ink)}
+h1{margin-top:22px;font:600 clamp(48px,5.9vw,92px)/1 var(--serif);letter-spacing:-.01em;color:var(--navy);text-wrap:balance}
+h1 i{font-weight:600}
+.lede{margin-top:28px;max-width:38ch;font-size:clamp(17px,1.3vw,19px);color:#353a4b}
+.acts{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+.btn{font:600 15px/1 var(--sans);text-decoration:none;padding:16px 26px;background:var(--navy);color:#fff}
+.btn.line{background:none;color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
+.courts{margin-top:clamp(36px,6vh,64px);padding-top:18px;border-top:1px solid var(--rule);font:400 14.5px/1.7 var(--sans);color:var(--muted);max-width:54ch}
+.courts b{font-weight:600;color:var(--navy)}
+
+/* the arch: a jaali screen now, a photograph later */
+.arch{position:relative;height:calc(100svh - 150px);min-height:520px;max-height:760px;border-radius:999px 999px 0 0;overflow:hidden;background:var(--navy-2)}
+.arch svg{position:absolute;inset:0;width:100%;height:100%}
+.arch::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(70% 55% at 50% 30%,rgba(255,226,160,.22),transparent 70%),linear-gradient(180deg,transparent 55%,rgba(6,16,58,.75))}
+.arch::after{content:"";position:absolute;inset:12px 12px 0;z-index:2;border:1px solid rgba(220,192,122,.75);border-bottom:0;border-radius:999px 999px 0 0}
+.arch figcaption{position:absolute;z-index:3;left:0;right:0;bottom:26px;text-align:center;font:500 13px/1.4 var(--sans);letter-spacing:.06em;color:var(--gold-lt)}
+
+@media (max-width:900px){
+ .mast .wrap{flex-direction:column;align-items:stretch;gap:12px;padding-block:16px 0}
+ .badge{width:54px;height:33px}.wm-name{font-size:17.5px}.wm-tag{font-size:10.5px}
+ .menu{border-top:1px solid var(--rule)}
+ .menu ul{justify-content:space-between;gap:8px}
+ .menu a{display:block;padding:13px 0 12px;font-size:13.5px;white-space:nowrap}
+ .hero .wrap{grid-template-columns:1fr;gap:0;padding-top:24px}
+ .arch{order:-1;height:230px;min-height:0;width:64%;margin:0 auto}
+ .arch figcaption{display:none}
+ .text{padding:30px 0 40px}
+ h1{font-size:clamp(42px,11.5vw,54px);margin-top:14px}
+ .lede{font-size:17px;margin-top:18px}
+ .acts{margin-top:26px}.btn{flex:1;text-align:center;padding:15px 12px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="nks-badge" viewBox="0 0 68 42"><rect x=".75" y=".75" width="66.5" height="40.5" fill="#0d1f5c" stroke="#c4a24c" stroke-width="1.5"/><rect x="3.6" y="3.6" width="60.8" height="34.8" fill="none" stroke="#c4a24c" stroke-width=".6" opacity=".85"/><text x="34" y="28.6" text-anchor="middle" font-family="Libre Baskerville,Georgia,serif" font-weight="700" font-size="19.5" letter-spacing="-1.3"><tspan fill="#fff">N</tspan><tspan fill="#d9b85a">K</tspan><tspan fill="#fff">S</tspan></text></symbol></svg>
+
+<header class="mast">
+ <div class="wrap">
+  <a class="brand" href="#"><svg class="badge"><use href="#nks-badge"/></svg><span><span class="wm-name">NKS LAW OFFICES</span><span class="wm-tag">Advocates &amp; Solicitors</span></span></a>
+  <nav class="menu"><ul><li><a href="#" aria-current="page">Home</a></li><li><a href="#">About us</a></li><li><a href="#">Practice areas</a></li><li><a href="#">Our team</a></li><li><a href="#">Contact us</a></li></ul></nav>
+ </div>
+</header>
+
+<main class="hero">
+ <div class="wrap">
+  <div class="text">
+   <p class="where">New Delhi, Faridabad and Chandigarh</p>
+   <h1>Advocates &amp; Solicitors, <i>led by a partner in every matter.</i></h1>
+   <p class="lede">NKS Law Offices is a law firm in dispute resolution, regulatory matters and commercial advisory, founded by Adv N K Sharma.</p>
+   <p class="acts"><a class="btn" href="#">Practice areas</a><a class="btn line" href="#">About the firm</a></p>
+   <p class="courts">Before the <b>Supreme Court of India</b>, the <b>Delhi</b> and <b>Punjab &amp; Haryana High Courts</b>, the NCLT, DRT, RERA and Consumer Commissions.</p>
+  </div>
+  <figure class="arch" aria-hidden="true">
+   <svg>
+    <defs>
+     <!-- an eight-pointed-star jaali, the stone screen of Indian civic architecture -->
+     <pattern id="jaali" width="64" height="64" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#c4a24c" stroke-width="1" opacity=".72">
+       <circle cx="0" cy="0" r="32"/><circle cx="64" cy="0" r="32"/><circle cx="0" cy="64" r="32"/><circle cx="64" cy="64" r="32"/><circle cx="32" cy="32" r="32"/>
+       <circle cx="32" cy="32" r="3.6" fill="#c4a24c" stroke="none" opacity=".55"/>
+      </g>
+     </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#jaali)"/>
+   </svg>
+   
+  </figure>
+ </div>
+</main>
+</body>
+</html>

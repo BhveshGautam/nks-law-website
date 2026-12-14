@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direction 2: Seal (preview)</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+ --navy:#0d1f5c;--navy-2:#09174a;--navy-3:#06103a;--gold:#c4a24c;--gold-lt:#dcc07a;--gold-ink:#7d6118;
+ --ink:#1b1f2e;--on:#d3d9ea;--on-2:#9fabcf;
+ --serif:"Libre Baskerville",Georgia,serif;--sans:"Source Sans 3",system-ui,sans-serif;
+ --pad:clamp(16px,3.4vw,48px);
+}
+*{box-sizing:border-box;margin:0}
+body{font:400 17px/1.6 var(--sans);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+
+/* masthead: centred, like an engraved letterhead */
+.mast{text-align:center;padding:22px var(--pad) 0}
+.brand{display:inline-flex;align-items:center;gap:14px;text-decoration:none;color:var(--navy)}
+.badge{width:62px;height:38px;flex:none}
+.wm-name{display:block;font:700 21px/1.1 var(--serif);letter-spacing:.03em;white-space:nowrap;text-align:left}
+.wm-tag{display:flex;align-items:center;gap:8px;margin-top:6px;font:400 11.5px/1 var(--serif);color:var(--gold-ink);white-space:nowrap}
+.wm-tag::before,.wm-tag::after{content:"";flex:1;height:1px;background:var(--gold)}
+.menu ul{display:flex;justify-content:center;gap:40px;list-style:none;padding:16px 0 14px}
+.menu a{font:600 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--navy);padding:6px 0}
+.menu a[aria-current]{color:var(--gold-ink)}
+
+/* the seal: a navy field framed exactly as the badge is framed */
+.seal{position:relative;margin:0 var(--pad);height:calc(100svh - 150px);min-height:560px;
+ background:radial-gradient(120% 90% at 30% 40%,#13286e 0%,var(--navy-2) 55%,var(--navy-3) 100%);color:#fff;overflow:hidden}
+.seal::before,.seal::after{content:"";position:absolute;pointer-events:none}
+.seal::before{inset:14px;border:1.5px solid var(--gold)}
+.seal::after{inset:22px;border:.75px solid rgba(196,162,76,.7)}
+.plate{position:absolute;inset:22px;display:grid;grid-template-rows:auto 1fr auto;padding:clamp(28px,4vw,56px) clamp(28px,5vw,80px)}
+.corner{display:flex;justify-content:space-between;gap:24px;font:600 12.5px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-lt)}
+.corner span:last-child{text-align:right}
+.statement{align-self:center;max-width:1000px}
+.statement h1{font:700 clamp(38px,4.9vw,72px)/1.12 var(--serif);letter-spacing:-.012em}
+.statement h1 i{font-weight:400;color:var(--gold-lt)}
+.statement p{margin-top:28px;max-width:34em;font-size:clamp(17px,1.3vw,19px);color:var(--on)}
+.foot{display:flex;align-items:end;justify-content:space-between;gap:24px}
+.ctl{display:flex;align-items:center;gap:18px;font:600 13px/1 var(--sans);color:var(--on-2);letter-spacing:.08em}
+.ctl button{width:38px;height:38px;border:1px solid rgba(196,162,76,.55);background:none;color:#fff;display:grid;place-items:center;cursor:pointer}
+.ctl .ticks{display:flex;gap:6px}.ctl .ticks i{width:28px;height:2px;background:rgba(255,255,255,.25)}.ctl .ticks i:first-child{background:var(--gold)}
+.foot a{font:600 15px/1 var(--sans);text-decoration:none;color:#fff;padding:15px 24px;border:1px solid var(--gold)}
+.under{padding:56px var(--pad) 40px;text-align:center}
+.under p{font:400 12.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);font-weight:600}
+.under h2{margin-top:14px;font:700 34px/1.2 var(--serif);color:var(--navy)}
+
+@media (max-width:900px){
+ .mast{padding-top:16px}
+ .badge{width:52px;height:32px}.wm-name{font-size:17px}.wm-tag{font-size:10.5px}
+ .menu ul{justify-content:space-between;gap:6px;padding:14px 4px 12px}
+ .menu a{font-size:11px;letter-spacing:.06em;white-space:nowrap}
+ .seal{height:auto;min-height:calc(100svh - 128px)}
+ .seal::before{inset:8px}.seal::after{inset:13px}
+ .plate{position:relative;inset:auto;margin:13px;min-height:calc(100svh - 154px);padding:28px 22px 26px;gap:40px}
+ .corner{font-size:11px;letter-spacing:.1em;flex-direction:column;gap:4px}
+ .corner span:last-child{text-align:left}
+ .statement h1{font-size:clamp(33px,9vw,42px)}
+ .statement p{font-size:16.5px;margin-top:20px}
+ .foot{flex-direction:column-reverse;align-items:stretch;gap:24px}
+ .foot a{text-align:center}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="nks-badge" viewBox="0 0 68 42"><rect x=".75" y=".75" width="66.5" height="40.5" fill="#0d1f5c" stroke="#c4a24c" stroke-width="1.5"/><rect x="3.6" y="3.6" width="60.8" height="34.8" fill="none" stroke="#c4a24c" stroke-width=".6" opacity=".85"/><text x="34" y="28.6" text-anchor="middle" font-family="Libre Baskerville,Georgia,serif" font-weight="700" font-size="19.5" letter-spacing="-1.3"><tspan fill="#fff">N</tspan><tspan fill="#d9b85a">K</tspan><tspan fill="#fff">S</tspan></text></symbol></svg>
+
+<header class="mast">
+ <a class="brand" href="#"><svg class="badge"><use href="#nks-badge"/></svg><span><span class="wm-name">NKS LAW OFFICES</span><span class="wm-tag">Advocates &amp; Solicitors</span></span></a>
+ <nav class="menu"><ul><li><a href="#" aria-current="page">Home</a></li><li><a href="#">About us</a></li><li><a href="#">Practice areas</a></li><li><a href="#">Our team</a></li><li><a href="#">Contact us</a></li></ul></nav>
+</header>
+
+<main>
+ <section class="seal">
+  <div class="plate">
+   <p class="corner"><span>Advocates &amp; Solicitors</span><span>New Delhi&ensp;Faridabad&ensp;Chandigarh</span></p>
+   <div class="statement">
+    <h1>A partner-led law firm, <i>before the courts and tribunals of India.</i></h1>
+    <p>Dispute resolution, regulatory matters and commercial advisory, under the direction of Adv N K Sharma, in practice since 1999.</p>
+   </div>
+   <div class="foot">
+    <div class="ctl"><button aria-label="Pause">&#10074;&#10074;</button><span class="ticks"><i></i><i></i><i></i></span><span>1 of 3</span></div>
+    <a href="#">About the firm</a>
+   </div>
+  </div>
+ </section>
+ <section class="under"><p>Practice areas</p><h2>Seven areas of practice</h2></section>
+</main>
+</body>
+</html>
